@@ -20,9 +20,9 @@ const preguntas = [
       "Por ahora solo atendemos ventas en el establecimiento. Estamos trabajando para habilitar envíos a domicilio próximamente.",
   },
   {
-    pregunta: "¿Puedo apartar un producto?",
+    pregunta: "¿Cómo hago un pedido?",
     respuesta:
-      "Sí, puedes apartar tu producto llamando o escribiendo por WhatsApp, y recogerlo en tienda el mismo día.",
+      "Agrega tus productos al carrito desde la Tienda y entra a Ir al checkout. Llena tus datos, elige cómo vas a pagar y confirma tu pedido. Después solo recógelo en tienda con tu número de pedido.",
   },
   {
     pregunta: "¿Aceptan tarjeta de crédito o débito?",
